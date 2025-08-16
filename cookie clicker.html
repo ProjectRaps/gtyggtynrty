@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Cookie Clicker</title>
+    <style>
+        html, body {
+            height: 100%;
+            margin: 0;
+            padding: 0;
+            background: #000;
+        }
+        body {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+        }
+        .iframe-container {
+            width: 90vw;
+            height: 90vh;
+            max-width: 1280px;
+            max-height: 720px;
+            box-shadow: 0 0 24px #222;
+            border-radius: 8px;
+            overflow: hidden;
+            background: #222;
+        }
+        iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+        h1 {
+            color: #fff;
+            margin-bottom: 20px;
+            font-family: Arial, sans-serif;
+        }
+    </style>
+</head>
+<body>
+    <h1>Cookie Clicker</h1>
+    <div class="iframe-container">
+        <iframe src="https://vexinity.vercel.app/games/cookieclicker/index.html" allowfullscreen></iframe>
+    </div>
+</body>
+</html>
